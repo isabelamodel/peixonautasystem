@@ -2,6 +2,7 @@
 #include <string.h>
 #include <ctype.h>
 #include "../include/conf.h"
+#include <stdlib.h>
 
 void limpar_tela()
 {
